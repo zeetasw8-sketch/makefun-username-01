@@ -12,7 +12,7 @@
 - Source bundle: bundle-username.tar.gz (221,891 bytes)
 - Gate: main.ts run twice, byte-identical entry.txt (16 chars)
 - Local check: ok=true, failed=[] — thinking_reproduces 100% (82/82 authored), thinking_priced pass (1 usage record), thinking_revised pass (README.md from 2 messages), repo_created_after_open pass
-- Live status at submit: stage "submitted" (checks still running — grading queue behind; re-check in 5 min), round 1, outcome null
+- Live status at submit: stage "checked" (verified 20:11 WIB after re-check), round 1, outcome null
 - Claim code: AF-9R1QR-QE9V4-SN0RT-NW64A (keep private; also retrievable via `makefun status --submission <id>`)
 - Claim destination (if it wins): Solana 4gkdo1ynmC1Eg4Y3U84uKwXrWnm2BMP3jhdPv7p4H4VQ via claim destination field
 - Deadline: 27 Nov 2026 06:50 WIB (2026-11-26T23:50:00Z); top places share $5
